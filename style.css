@@ -890,7 +890,7 @@ summary>.body-info-images{
 .autofit-img{
     width: 500%;
     max-width:100%;
-    max-height: 500px;
+    max-height: 400px;
     /* border: 1px solid red; */
 }
 
